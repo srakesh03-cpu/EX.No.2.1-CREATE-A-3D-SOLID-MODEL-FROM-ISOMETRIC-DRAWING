@@ -37,11 +37,12 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3) Select Design → Drawing → From Design to generate the 2D drawing.
 4) Place the Front, Top and Side views on the drawing sheet and add the required dimensions.
 5) Save the completed design and export the drawing as a PDF if required.
-   <img width="1182" height="687" alt="image" src="https://github.com/user-attachments/assets/a68c914b-0b8e-452f-bc09-7cc3fd094654" />
 
+<img width="1072" height="657" alt="Screenshot 2026-12-07 141749" src="https://github.com/user-attachments/assets/2ea6030c-3220-45d3-a55b-af3d99864a11" />
 
 ## OUTPUT
-<img width="1182" height="687" alt="image" src="https://github.com/user-attachments/assets/4c2c6095-e663-4116-b403-06da0971a9dc" />
+
+<img width="1002" height="707" alt="Screenshot 2026-12-07 141525" src="https://github.com/user-attachments/assets/c4e39d19-9c19-4ead-973f-3b3258f1d189" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
